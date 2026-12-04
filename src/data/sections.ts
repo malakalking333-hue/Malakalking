@@ -1,6 +1,6 @@
 import type { StyleId } from '../lib/scene/types';
 import type { GalleryItem, SectionId } from '../types';
-import kidsCover from '../assets/sections/kids-cover.jpg';
+import kidsCover from '../assets/sections/kids-item.jpg';
 import animeCover from '../assets/sections/anime-cover.jpg';
 import adultsCover from '../assets/sections/adults-cover.jpg';
 

@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #050506;
+  --color-ink-2: #0c0d10;
+  --color-surface: #121317;
+  --color-surface-2: #1d1f25;
+  --color-brand: #12967f;
+  --color-brand-2: #7c3aed;
+  --color-muted: #a1a1aa;
+  --color-faint: #71717a;
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root { color-scheme: dark; font-family: "Cairo", system-ui, sans-serif; background: #050506; }
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.glass { background: rgb(8 9 10 / 82%); backdrop-filter: blur(18px); }
+.shadow-brand { box-shadow: 0 8px 24px rgb(18 150 127 / 28%); }
+.btn-sheen { position: relative; overflow: hidden; }
+.btn-sheen::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 25%, rgb(255 255 255 / 12%) 48%, transparent 70%); transform: translateX(-110%); transition: transform .65s ease; }
+.btn-sheen:hover::after { transform: translateX(110%); }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@keyframes fade-in { from { opacity: 0 } to { opacity: 1 } }
+@keyframes pop-in { from { opacity: 0; transform: scale(.96) translateY(8px) } to { opacity: 1; transform: scale(1) translateY(0) } }
+@keyframes sheet-in { from { transform: translateY(100%) } to { transform: translateY(0) } }
+@keyframes drift { 0%, 100% { transform: translate(-50%, 0) } 50% { transform: translate(-50%, 14px) } }
+@keyframes shake { 0%, 100% { transform: translateX(0) } 25% { transform: translateX(5px) } 75% { transform: translateX(-5px) } }
+.animate-fade { animation: fade-in .18s ease-out both; }
+.animate-pop { animation: pop-in .22s ease-out both; }
+.animate-sheet { animation: sheet-in .26s ease-out both; }
+.animate-drift { animation: drift 6s ease-in-out infinite; }
+.animate-shake { animation: shake .24s ease-in-out; }
+
+::selection { background: rgb(18 150 127 / 42%); color: white; }
+:focus-visible { outline: 2px solid #34d399; outline-offset: 3px; }

@@ -2,7 +2,7 @@ import type { CategoryId, GalleryItem, SectionId } from '../types';
 import animeSunset from '../assets/gallery/anime-sunset-town.jpg';
 import animeNeon from '../assets/gallery/anime-neon-city.jpg';
 import animeTrain from '../assets/gallery/anime-summer-train.jpg';
-import kidsKite from '../assets/sections/kids-cover.jpg';
+import kidsKite from '../assets/sections/kids-item.jpg';
 import kidsRainbow from '../assets/sections/kids-item.jpg';
 
 const VIDEO = 'https://videos.pexels.com/video-files/';
